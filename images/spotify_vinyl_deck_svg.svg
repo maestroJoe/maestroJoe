@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 176" width="960" height="176" role="img" aria-label="Spotify Spinning Vinyl Deck - Back in Black by AC/DC">
+  <rect width="960" height="176" fill="#335C67" stroke="#E09F3E" stroke-width="1.5"/>
+  <text x="24" y="28" fill="#FFF3B0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">$ SPOTIFY --NOW-PLAYING --VINYL</text>
+  <rect x="838" y="14" width="98" height="22" fill="#E09F3E"/>
+  <text x="887" y="29" text-anchor="middle" fill="#1A3138" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[SPINNING]</text>
+  <line x1="24" y1="42" x2="936" y2="42" stroke="#E09F3E" stroke-width="1"/>
+
+  <g transform="translate(88, 108)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="3.6s" repeatCount="indefinite"/>
+      <circle cx="0" cy="0" r="50" fill="#1A3138" stroke="#E09F3E" stroke-width="2"/>
+      <circle cx="0" cy="0" r="42" fill="none" stroke="#24424A" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="34" fill="none" stroke="#24424A" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="26" fill="none" stroke="#24424A" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="19" fill="#E09F3E" stroke="#FFF3B0" stroke-width="2"/>
+      <circle cx="0" cy="0" r="5" fill="#1F3B43" stroke="#E09F3E" stroke-width="1"/>
+      <line x1="0" y1="-48" x2="0" y2="-22" stroke="#FFF3B0" stroke-width="1.5" stroke-opacity="0.6"/>
+    </g>
+  </g>
+
+  <text x="164" y="80" fill="#F8CA7A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">SPOTIFY // ROCK &amp; ROLL SESSION</text>
+  <text x="164" y="108" fill="#FFF3B0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">Back in Black</text>
+  <text x="164" y="132" fill="#EFE6B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">AC/DC · Back in Black (1980)</text>
+
+  <rect x="760" y="92" width="176" height="36" fill="#FFF3B0"/>
+  <text x="848" y="115" text-anchor="middle" fill="#1A3138" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">LISTEN ON SPOTIFY ↗</text>
+</svg>

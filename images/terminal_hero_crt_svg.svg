@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="maestroJoe Vintage Terminal Header">
+  <defs>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#60A5FA" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="220" fill="#1F3B43" stroke="#FFF3B0" stroke-width="2"/>
+  <rect width="960" height="36" fill="#24424A"/>
+  <line x1="0" y1="36" x2="960" y2="36" stroke="#E09F3E" stroke-width="2"/>
+  <rect x="18" y="12" width="12" height="12" fill="#E09F3E"/>
+  <rect x="36" y="12" width="12" height="12" fill="#335C67"/>
+  <rect x="54" y="12" width="12" height="12" fill="none" stroke="#FFF3B0" stroke-width="1.5"/>
+  <text x="82" y="23" fill="#FFF3B0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">MAESTROJOE@SHILLONG-RIG:~ — BASH (80x24)</text>
+  <text x="940" y="23" text-anchor="end" fill="#E09F3E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">[ROCK &amp; ROLL EDITION]</text>
+
+  <g>
+    <animateTransform attributeName="transform" type="scale" values="0.02 0.01; 1.02 0.02; 1 1" keyTimes="0; 0.45; 1" dur="0.7s" fill="freeze" additive="sum"/>
+    <text x="32" y="72" fill="#E09F3E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">$ whoami --verbose</text>
+    <text x="32" y="114" fill="#FFF3B0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" font-weight="700">Junevenson Mark Kharkongor</text>
+    <text x="32" y="144" fill="#EFE6B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">&gt; @maestroJoe // ML · Full-Stack · Data · Experimentation</text>
+    <rect x="32" y="164" width="896" height="36" fill="#335C67" stroke="#E09F3E" stroke-width="1"/>
+    <text x="46" y="187" fill="#FFF3B0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">"Why does this work, and where does it stop working?" — build → experiment → evaluate → improve</text>
+  </g>
+
+  <rect width="960" height="220" fill="url(#scanlines)" pointer-events="none"/>
+</svg>

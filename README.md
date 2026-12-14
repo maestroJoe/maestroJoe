@@ -1,7 +1,7 @@
 <a name="top"></a>
 
 <p align="center">
-  <img src="https://github.com/maestroJoe/maestroJoe/blob/main/images/terminal-hero-crt.svg?raw=true" width="100%" alt="maestroJoe Vintage Terminal Header"/>
+  <img src="https://github.com/maestroJoe/maestroJoe/main/images/terminal-hero-crt.svg?raw=true" width="100%" alt="maestroJoe Vintage Terminal Header"/>
 </p>
 
 <table>

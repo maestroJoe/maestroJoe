@@ -1,7 +1,7 @@
 <a name="top"></a>
 
 <p align="center">
-  <img src="./images/terminal-hero-crt.svg" width="100%" alt="maestroJoe Vintage Terminal Header"/>
+  <img src="https://github.com/maestroJoe/maestroJoe/blob/main/images/terminal-hero-crt.svg?raw=true" width="100%" alt="maestroJoe Vintage Terminal Header"/>
 </p>
 
 <table>
@@ -22,7 +22,7 @@
       </p>
     </td>
     <td width="35%" align="center" valign="middle">
-      <img src="./images/avatar.jpg" width="180" style="border-radius: 50%;" alt="Junevenson Mark Kharkongor"/><br/>
+      <img src="https://github.com/maestroJoe/maestroJoe/blob/main/images/avatar.jpg?raw=true" width="180" alt="Junevenson Mark Kharkongor"/><br/>
       <sub><code>[OK] Joe (maestroJoe)</code> — riding out between ML experiments and full-stack builds.</sub>
     </td>
   </tr>
@@ -31,7 +31,7 @@
 <br/>
 
 <p align="center">
-  <img src="./images/commit-waveform-2026.svg" width="100%" alt="Commit Telemetry 2026 Waveform"/>
+  <img src="https://github.com/maestroJoe/maestroJoe/blob/main/images/commit-waveform-2026.svg?raw=true" width="100%" alt="Commit Telemetry 2026 Waveform"/>
 </p>
 
 <br/>
@@ -62,7 +62,7 @@
 
 <p align="center">
   <a href="https://open.spotify.com/track/08mG3Y1vljYA6bvDt4Wqkj">
-    <img src="./images/spotify-vinyl-deck.svg" width="100%" alt="On Rotation - Back in Black by AC/DC on Spotify"/>
+    <img src="https://github.com/maestroJoe/maestroJoe/blob/main/images/spotify-vinyl-deck.svg?raw=true" width="100%" alt="On Rotation - Back in Black by AC/DC on Spotify"/>
   </a>
 </p>
 
